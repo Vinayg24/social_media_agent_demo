@@ -1,0 +1,12 @@
+.env
+social_agent.db
+config/token.json
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output/
+backend/venv/
+node_modules/
+dist/
+build/
