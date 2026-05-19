@@ -224,9 +224,7 @@ n8n opens at `http://localhost:5678`
 ## 👨‍💻 Author
 
 **Vinay Goswami**
-- Email: goswamivinay742@gmail.com
-- Built in 2 days as a full-stack AI automation project
-
+- Email: vinaygoswami2404@gmail.com
 ---
 
 ## 📄 License
